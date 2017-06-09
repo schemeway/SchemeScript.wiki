@@ -1,7 +1,6 @@
 <html>
 
 <body>
-<h1>Scheme Perspective</h1>
 
 The perspective adds menu items and toolbar buttons.
 
