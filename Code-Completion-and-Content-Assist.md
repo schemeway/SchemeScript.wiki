@@ -1,7 +1,7 @@
 
 <html>
 <body>
-<h1>Content Assist</h1>
+<h2>Content Assist</h2>
 
 <p>
 	<i>Content Assist</i> is a general concept encompassing:
