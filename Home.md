@@ -1,7 +1,8 @@
-# Welcome to the SchemeScript wiki!
+## Welcome to the SchemeScript wiki!
 
-Currently we only have our user guide, but it's quite explanatory.  
+* Check out our UserGuide!  
+* Feedback is greatly appreciated.  
 
-Feedback is much appreciated  
-Contributing to this wiki is encouraged
-:)
+### Contact us:
+* luserx0@gmail.com 
+<!--- just for now, anybody wanting to put their contact details is welcome to do so --->
