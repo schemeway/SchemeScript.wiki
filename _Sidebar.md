@@ -1,7 +1,7 @@
 ## Contents
 - **SchemeScript UserGuide**
     - [Overview](Overview)
-    - [QuickStart](QuickStart)
+    - [Quick_Start](Quick_Start)
     - [Editing](Editing)
     - [Code Completion and Content Assist](Code-Completion-and-Content-Assist)
     - [Interacting with an Interpreter](Interacting-with-an-Interpreter)
