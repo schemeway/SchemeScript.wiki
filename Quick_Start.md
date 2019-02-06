@@ -1,6 +1,6 @@
 This guide shows how to quickly create and run a scheme file using this plugin, all menu options are in top toolbar of eclipse
 * **Setting up Scheme Plugin** 
-  - **Installation:** see Installation of readme to install the plugin, and restart eclipse
+  - **Installation:** See Installation of readme to install the plugin, and restart eclipse
   - **Scheme perspective:** Window→Perspective→Open Perspective→other → scheme to see scheme perspective
   - **Select Interpreter:** Scheme→Select Interpreter→ SISC Interpreter
 * **Create New Scheme Project** 
